@@ -4,33 +4,33 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>LNGSHOT - Members, Shows & Content Hub</title>
+<title>LNGSHOT - Members, Shows & Official Fan Hub</title>
 
-<meta name="description" content="Explore LNGSHOT members, variety shows, and exclusive content all in one place.">
+<meta name="description" content="Discover LNGSHOT members, variety shows, and exclusive content. Your complete LNGSHOT fan hub with profiles, media, and updates.">
 
-<meta property="og:site_name" content="LNGSHOT">
-<meta property="og:title" content="LNGSHOT - Members & Shows">
+<link rel="canonical" href="https://tergelsaran33.github.io/">
+
+<meta property="og:title" content="LNGSHOT Official Hub">
+<meta property="og:description" content="Explore LNGSHOT members and shows in one place.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://i.imgur.com/4A0p7YH.jpg">
-<meta property="og:url" content="https://lngshot.carrd.co">
+<meta property="og:url" content="https://tergelsaran33.github.io/">
 
-<link rel="icon" type="image/png" href="logo.webp">
-<link rel="apple-touch-icon" href="logo.webp">
+<link rel="icon" href="logo.webp">
 
 <style>
 body{
     margin:0;
-    font-family:Arial;
+    font-family:Arial, sans-serif;
     background:#111;
     color:white;
-    line-height:1.4;
+    line-height:1.6;
 }
 
+/* HEADER */
 header{
     background:black;
-    padding:15px;
-    display:flex;
-    align-items:center;
+    padding:15px 20px;
 }
 
 .logo{
@@ -39,44 +39,57 @@ header{
     font-weight:bold;
 }
 
+/* CONTAINER */
 .container{
     padding:20px;
+    max-width:1200px;
+    margin:auto;
 }
 
-.row{
-    display:flex;
-    overflow-x:auto;
-}
-
-.card{
-    margin-right:10px;
-}
-
-.card img{
-    width:200px;
-    border-radius:5px;
-    transition: transform 0.3s;
-}
-
-.card img:hover{
-    transform:scale(1.1);
-}
-
+/* TEXT */
 h1{
     margin:20px 0 10px;
 }
 
-h2{
-    margin-top:40px;
+p{
+    color:#ccc;
+    max-width:800px;
 }
 
+/* ROW */
+.row{
+    display:flex;
+    overflow-x:auto;
+    gap:12px;
+    padding-bottom:10px;
+}
+
+/* CARD */
+.card img{
+    width:200px;
+    height:auto;
+    border-radius:6px;
+    transition: transform 0.3s ease, box-shadow 0.3s;
+}
+
+.card img:hover{
+    transform:scale(1.1);
+    box-shadow:0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* SCROLLBAR */
+.row::-webkit-scrollbar{
+    height:8px;
+}
+.row::-webkit-scrollbar-thumb{
+    background:#444;
+    border-radius:10px;
+}
+
+/* MOBILE */
 @media (max-width:600px){
     .logo{
         font-size:22px;
-    }
-
-    .container{
-        padding:15px;
     }
 
     .card img{
@@ -99,8 +112,13 @@ h2{
 
 <div class="container">
 
-<!-- ✅ Added H1 -->
 <h1>LNGSHOT Official Content Hub</h1>
+
+<p>
+LNGSHOT is a rising K-pop group known for their powerful performances, unique visuals, and engaging variety content. 
+This fan hub brings together everything you need in one place — from member profiles to entertaining shows and exclusive media. 
+Stay connected with LNGSHOT and explore their world anytime, anywhere.
+</p>
 
 <h2>Members Profile</h2>
 
@@ -108,25 +126,29 @@ h2{
 
 <div class="card">
 <a href="https://youtube.com">
-<img src="https://static.wikia.nocookie.net/kpop/images/4/43/LNGSHOT_Louis_Backseat_concept_photo_1.png">
+<img src="https://static.wikia.nocookie.net/kpop/images/4/43/LNGSHOT_Louis_Backseat_concept_photo_1.png"
+loading="lazy" width="200" alt="LNGSHOT Louis">
 </a>
 </div>
 
 <div class="card">
 <a href="https://youtube.com">
-<img src="https://static.wikia.nocookie.net/kpop/images/0/0f/LNGSHOT_Woojin_Backseat_concept_photo_1.png">
+<img src="https://static.wikia.nocookie.net/kpop/images/0/0f/LNGSHOT_Woojin_Backseat_concept_photo_1.png"
+loading="lazy" width="200" alt="LNGSHOT Woojin">
 </a>
 </div>
 
 <div class="card">
 <a href="https://youtube.com">
-<img src="https://static.wikia.nocookie.net/kpop/images/d/d3/LNGSHOT_Ohyul_Backseat_concept_photo_1.png">
+<img src="https://static.wikia.nocookie.net/kpop/images/d/d3/LNGSHOT_Ohyul_Backseat_concept_photo_1.png"
+loading="lazy" width="200" alt="LNGSHOT Ohyul">
 </a>
 </div>
 
 <div class="card">
 <a href="https://youtube.com">
-<img src="https://static.wikia.nocookie.net/kpop/images/d/d6/LNGSHOT_Ryul_Backseat_concept_photo_1.png">
+<img src="https://static.wikia.nocookie.net/kpop/images/d/d6/LNGSHOT_Ryul_Backseat_concept_photo_1.png"
+loading="lazy" width="200" alt="LNGSHOT Ryul">
 </a>
 </div>
 
@@ -137,19 +159,29 @@ h2{
 <div class="row">
 
 <div class="card">
-<!-- ❌ fixed local file link -->
 <a href="lnngshot4sho.html">
-<img src="https://i.imgur.com/4A0p7YH.jpg">
+<img src="https://i.imgur.com/4A0p7YH.jpg"
+loading="lazy" width="200" alt="LNGSHOT Show 1">
 </a>
 </div>
 
 <div class="card">
 <a href="#">
-<img src="https://i.imgur.com/THF4K7H.jpg">
+<img src="https://i.imgur.com/THF4K7H.jpg"
+loading="lazy" width="200" alt="LNGSHOT Show 2">
 </a>
 </div>
 
 </div>
+
+<h2>About LNGSHOT</h2>
+
+<p>
+LNGSHOT (롱샷), also stylized as LONG SHOT, is a 4-member South Korean boy group under MORE VISION. The group consists of Ohyul, Ryul, Woojin, and Louis. They released their first pre-debut mixtape 4SHOBOIZ MIXTAPE on November 5, 2025, followed by their first pre-debut single “Saucin’” on December 22, 2025. They officially debuted on January 13, 2026 with the EP SHOT CALLERS.
+
+Group Name Meaning: LNGSHOT is short for “LONG SHOT”. It expresses the idea of being an underdog and becoming successful as a long shot. The name also reflects the importance of taking opportunities and challenging yourself, since the challenge itself is meaningful.
+Official Greeting: “It’s LNGSHOT 4SHO! Hello, we are LNGSHOT!”
+</p>
 
 </div>
 
